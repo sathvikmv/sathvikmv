@@ -1,6 +1,6 @@
 <!-- Top Shields.io Badges -->
 <p align="left">
-  <a href="https://personal-portfolio-three-psi-90.vercel.app/">
+  <a href="https://vercel.app">
     <img src="https://shields.io" alt="Portfolio Badge" />
   </a>
   <img src="https://shields.io" alt="Role Badge" />
@@ -21,7 +21,7 @@ const dev = {
   name: "Sathvik MV",
   role: "AI & Full Stack Developer",
   focus: ["AI agents", "ML models", "cloud-native apps"],
-  portfolio: "https://personal-portfolio-three-psi-90.vercel.app/"
+  portfolio: "https://vercel.app"
 };
 ```
 
